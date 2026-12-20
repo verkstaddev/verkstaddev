@@ -1,6 +1,6 @@
 ## 4. FlagForge — feature flags, RBAC and audit in one Go binary
 
-Repo: https://github.com/auzzybuilds/flagforge
+Repo: https://github.com/verkstaddev/flagforge
 
 **Show HN title (70 chars):**
 
@@ -63,7 +63,7 @@ and time, SSE live updates, Prometheus metrics, health/ready endpoints, request
 IDs and security headers. Deterministic percentage rollout and per-user
 allow/deny overrides.
 
-Repo: https://github.com/auzzybuilds/flagforge
+Repo: https://github.com/verkstaddev/flagforge
 
 Measured on a 2-core VM over loopback: ~15.3k eval requests/s, p95 3.3 ms.
 Raw output and commands are in docs/BENCHMARKS.md.
@@ -82,7 +82,7 @@ do you need export to your SIEM? Would a Postgres backend change your mind?
 
 ```
 built FlagForge: self-hosted feature flags in one Go binary. deterministic % rollout, allow/deny overrides, RBAC, hashed SDK keys, audit log, SSE live dashboard, Prometheus metrics. ~15.3k evals/s on a 2-core VM. MIT.
-https://github.com/auzzybuilds/flagforge
+https://github.com/verkstaddev/flagforge
 ```
 
 **LinkedIn:**
@@ -98,7 +98,7 @@ live dashboard updates over server-sent events, and Prometheus metrics. The
 data lives in one JSON file with atomic writes.
 
 Repo (MIT, 45 test functions under the race detector):
-https://github.com/auzzybuilds/flagforge
+https://github.com/verkstaddev/flagforge
 
 It is single-node and honest about it: no replication, boolean flags only, no
 MFA or SSO yet. I'd like to hear from engineers who run flags in production:

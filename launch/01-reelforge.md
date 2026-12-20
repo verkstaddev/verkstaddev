@@ -1,6 +1,6 @@
 ## 1. Reelforge — code-first video rendering (TypeScript)
 
-Repo: https://github.com/auzzybuilds/reelforge
+Repo: https://github.com/verkstaddev/reelforge
 
 **Show HN title (63 chars):**
 
@@ -60,7 +60,7 @@ with retries and cancel, live progress over WebSocket, SQLite or Postgres, and
 a little studio page that plays finished renders.
 
 Real output (stills from the demo templates) and the full README are here:
-https://github.com/auzzybuilds/reelforge
+https://github.com/verkstaddev/reelforge
 
 Honest limits: no audio, no drag-and-drop editor, and 1080p renders are slow on
 small VMs (measured numbers are in the README, you can rerun them).
@@ -74,7 +74,7 @@ use it? Brutal feedback is welcome.
 
 ```
 made Reelforge: a video is just typed TS data -> headless Chromium paints frames -> ffmpeg makes an MP4. job queue, live progress, SQLite/Postgres, 1080p + 9:16 templates. no audio, no editor. MIT, 241 tests.
-https://github.com/auzzybuilds/reelforge
+https://github.com/verkstaddev/reelforge
 ```
 
 **LinkedIn:**
@@ -92,7 +92,7 @@ Things I'm proud of: deterministic frames with parallel workers, and a cancel
 that actually cleans up. Things it doesn't do: audio, a timeline editor, or
 fast 4K renders.
 
-Repo (MIT, 241 tests): https://github.com/auzzybuilds/reelforge
+Repo (MIT, 241 tests): https://github.com/verkstaddev/reelforge
 Would love feedback from anyone who ships video regularly.
 
 — Auzzy

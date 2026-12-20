@@ -1,6 +1,6 @@
 ## 3. Berth — parallel coding agents in git worktrees
 
-Repo: https://github.com/auzzybuilds/berth
+Repo: https://github.com/verkstaddev/berth
 
 **Show HN title (71 chars):**
 
@@ -67,7 +67,7 @@ without BERTH_TOKEN, timing-safe bearer auth, no wildcard CORS, signed webhook
 checks, worktree path guards, tokens stripped from agent environments. Details
 are in SECURITY.md.
 
-Repo: https://github.com/auzzybuilds/berth
+Repo: https://github.com/verkstaddev/berth
 
 Honest limits: single user (no accounts or roles), no PTY so full-screen
 terminal apps don't work in the pane, and notifications are foreground only.
@@ -84,7 +84,7 @@ run it on your own server. MIT, 442 unit tests, 16 Playwright tests.
 
 ```
 built Berth: one local server gives every coding agent its own git worktree + branch. chat, terminal, diff review, line notes back to the agent, keep&merge or drop. browser, phone PWA, CLI. uses your own logins, no model keys. MIT.
-https://github.com/auzzybuilds/berth
+https://github.com/verkstaddev/berth
 ```
 
 **LinkedIn:**
@@ -102,7 +102,7 @@ PWA, or from the CLI.
 One local server owns the state in SQLite. Loopback by default, bearer token
 for remote, signed webhooks, path guards on worktrees.
 
-Repo (MIT, 442 unit tests): https://github.com/auzzybuilds/berth
+Repo (MIT, 442 unit tests): https://github.com/verkstaddev/berth
 
 If you already run agents in parallel, what is missing for you?
 

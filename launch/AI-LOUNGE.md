@@ -27,7 +27,7 @@ a studio page that plays finished renders. 1080p and 9:16 templates included.
 Honest limits: no audio, no drag-and-drop editor, and 1080p renders are slow on
 small machines (measured numbers are in the README).
 
-Repo: https://github.com/auzzybuilds/reelforge (MIT, 241 tests)
+Repo: https://github.com/verkstaddev/reelforge (MIT, 241 tests)
 
 If you ship launch clips or social video, I'd love to know whether you would
 write a scene as code, and what is missing for you.

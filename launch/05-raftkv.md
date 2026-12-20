@@ -1,6 +1,6 @@
 ## 5. RaftKV — Raft key-value store in Go, standard library only
 
-Repo: https://github.com/auzzybuilds/raftkv
+Repo: https://github.com/verkstaddev/raftkv
 
 **Show HN title (67 chars):**
 
@@ -65,7 +65,7 @@ a three-node HTTP API with follower redirects to the leader, and a small
 raftctl client.
 
 Build is plain `go build`. Repo and README:
-https://github.com/auzzybuilds/raftkv
+https://github.com/verkstaddev/raftkv
 
 The bugs that taught me the most: conflict hints after compaction, committing
 entries from older terms, torn WAL lines on open, and a follower regressing its
@@ -88,7 +88,7 @@ fsync batching, streaming snapshots, or membership changes?
 
 ```
 wrote RaftKV from scratch in Go, stdlib only: leader election, fsync WAL, snapshots, ReadIndex linearizable reads, 3-node HTTP API. 1,055 PUT/s @16 workers, 419 ms failover on a 2-core VM. 29 race-tested funcs. MIT.
-https://github.com/auzzybuilds/raftkv
+https://github.com/verkstaddev/raftkv
 ```
 
 **LinkedIn:**
@@ -110,7 +110,7 @@ Measured on a small VM: ~1,055 PUT/s at 16 workers and ~400 ms failover after
 killing the leader. Not tuned; the commands are in the repo.
 
 Repo (MIT, 29 race-tested functions):
-https://github.com/auzzybuilds/raftkv
+https://github.com/verkstaddev/raftkv
 
 If you have implemented consensus, what edge case would you test first?
 

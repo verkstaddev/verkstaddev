@@ -3,7 +3,7 @@
 Goal: real eyes on the best work, real stars from people who actually want the tool. No fake accounts, no bought stars, no star-for-star trades, no vote rings. Every post is written as Auzzy, the builder, and follows the rules of the place it goes in.
 
 Rules for every post:
-- Use only "Auzzy" or "auzzybuilds". No real name, email, phone or address.
+- Use only "Auzzy" or "verkstaddev". No real name, email, phone or address.
 - Never mention job hunting, availability for hire, or anything close to it.
 - Disclose that you built it ("I built", "I'm Auzzy"). Reddit and HN both punish hidden self-promotion.
 - One post per place. Do not crosspost the same text to several subs on the same day.

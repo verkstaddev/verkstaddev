@@ -1,6 +1,6 @@
 ## 2. Trellis — personal coding agent in Go that grows its own skills
 
-Repo: https://github.com/auzzybuilds/trellis
+Repo: https://github.com/verkstaddev/trellis
 
 **Show HN title (74 chars):**
 
@@ -67,7 +67,7 @@ client, and a Telegram/Discord/signed-webhook gateway. `trellis eval` runs
 offline with a mock provider, and `trellis chat` works offline too, so you can
 try the whole loop without a key.
 
-Repo: https://github.com/auzzybuilds/trellis
+Repo: https://github.com/verkstaddev/trellis
 
 Honest limits: skill matching is keyword based, not embeddings; the skills are
 only as good as the model that writes them; and the recorded evals prove the
@@ -82,7 +82,7 @@ would you want it to remember or learn first?
 
 ```
 built Trellis: one Go binary coding agent. after a hard task it drafts a SKILL.md, you accept/edit it, and reuses it next time. any OpenAI-compatible endpoint incl. local. memory, cron, MCP, Telegram/Discord. MIT, 362 tests.
-https://github.com/auzzybuilds/trellis
+https://github.com/verkstaddev/trellis
 ```
 
 **LinkedIn:**
@@ -100,7 +100,7 @@ It runs on any OpenAI-compatible endpoint, keeps memory in SQLite plus
 Markdown, and can reach you on Telegram or Discord. One Go binary, MIT license,
 362 tests under the race detector.
 
-Repo: https://github.com/auzzybuilds/trellis
+Repo: https://github.com/verkstaddev/trellis
 
 I'm curious what builders think: should an agent write its own playbooks, or
 should those stay hand-written?
