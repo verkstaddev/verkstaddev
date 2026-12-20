@@ -1,4 +1,4 @@
-# Auzzy
+# Verkstad
 
 **Security-focused software engineer: detection tooling, DevSecOps CLIs and backend systems.** I build defensive security tools with public code, tests, CI and measured results, plus the backend systems underneath them. Go, Python, TypeScript.
 
