@@ -19,7 +19,7 @@ All times are US Eastern (ET), which is the best US morning window: 8:30–10:30
 
 | Day | Date | Time (ET) | Project | Channel | What to post |
 | --- | --- | --- | --- | --- | --- |
-| 0 | Sun Dec 20 (today) | now | Reelforge | AI Lounge | First project post (copy below). Site needs login — paste it yourself. |
+| 0 | Sun Dec 20 (today) | now | Reelforge | AI Lounge | First project post (copy in launch/AI-LOUNGE.md). Site needs login — paste it yourself. |
 | 0 | Sun Dec 20 | — | — | — | Prep only. No other posts. |
 | 1 | Mon Dec 21 | 8:30 AM | Reelforge | LinkedIn | Reelforge LinkedIn post |
 | 1 | Mon Dec 21 | 9:30 AM | Reelforge | Show HN | Submit repo URL, then paste the first comment in 1 minute |
@@ -50,3 +50,14 @@ Notes:
 - For LinkedIn, keep the link in the post body or in your first comment. Both work. Do not use hashtag spam; 3 relevant tags is enough.
 - Recommended post order: Reelforge (visual, easy to like) → Trellis → Berth → FlagForge → RaftKV (hardest sell, best for Go crowd).
 - Track stars daily in a simple sheet. Do not celebrate each star.
+
+---
+
+## Copy files (same content as launch/CAMPAIGN.md in the local project)
+
+- [launch/AI-LOUNGE.md](AI-LOUNGE.md) — first AI Lounge post (today, Reelforge)
+- [launch/01-reelforge.md](01-reelforge.md) — Show HN, r/SideProject, X, LinkedIn
+- [launch/02-trellis.md](02-trellis.md) — Show HN, r/LocalLLaMA, X, LinkedIn
+- [launch/03-berth.md](03-berth.md) — Show HN, r/selfhosted, X, LinkedIn
+- [launch/04-flagforge.md](04-flagforge.md) — Show HN, r/devops, X, LinkedIn
+- [launch/05-raftkv.md](05-raftkv.md) — Show HN, r/golang, X, LinkedIn
