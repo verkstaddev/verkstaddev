@@ -2,7 +2,7 @@
 
 **Security-focused software engineer: detection tooling, DevSecOps CLIs and backend systems.** I build defensive security tools with public code, tests, CI and measured results, plus the backend systems underneath them. Go, Python, TypeScript.
 
-[Portfolio](https://auzzybuilds.github.io/auzzy-portfolio/) · [GitHub](https://github.com/auzzybuilds) · [Email](mailto:auzzybuilds@gmail.com)
+[Portfolio](https://auzzybuilds.github.io/auzzy-portfolio/) · [GitHub](https://github.com/auzzybuilds)
 
 [![README links](https://github.com/auzzybuilds/auzzybuilds/actions/workflows/ci.yml/badge.svg)](https://github.com/auzzybuilds/auzzybuilds/actions/workflows/ci.yml)
 
@@ -41,6 +41,5 @@ Every project ships with automated tests, CI, a README with a design note where 
 
 ## Contact
 
-- **Email:** [auzzybuilds@gmail.com](mailto:auzzybuilds@gmail.com)
 - **GitHub:** [github.com/auzzybuilds](https://github.com/auzzybuilds)
 - **Portfolio:** [auzzybuilds.github.io/auzzy-portfolio](https://auzzybuilds.github.io/auzzy-portfolio/)
